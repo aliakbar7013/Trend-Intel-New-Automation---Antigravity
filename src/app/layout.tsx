@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
 import AnalyticsBeacon from '@/components/AnalyticsBeacon';
+import PageTransition from '@/components/PageTransition';
+import ScrollReveal from '@/components/ScrollReveal';
 import './globals.css';
 
 const jakarta = Plus_Jakarta_Sans({
@@ -32,6 +34,7 @@ export default function RootLayout({
     <html lang="en" className={`${jakarta.variable} ${inter.variable}`}>
       <body>
         <AnalyticsBeacon />
+        <ScrollReveal />
         <header className="site-header">
           <div className="container site-header-inner">
             <Link href="/" className="brand">
@@ -63,7 +66,9 @@ export default function RootLayout({
           </div>
         </header>
 
-        <main className="container">{children}</main>
+        <main className="container">
+          <PageTransition>{children}</PageTransition>
+        </main>
 
         <footer className="site-footer">
           <div className="container footer-inner">
