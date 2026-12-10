@@ -1,0 +1,52 @@
+[
+  {
+    "keyword": "Bank of America international wire transfer fee and limits 2026",
+    "cluster": "bank-fees",
+    "status": "pending"
+  },
+  {
+    "keyword": "Wells Fargo domestic and international wire transfer fees and daily limits 2026",
+    "cluster": "bank-fees",
+    "status": "pending"
+  },
+  {
+    "keyword": "Capital One Venture X foreign transaction and authorized user fees 2026",
+    "cluster": "credit-cards",
+    "status": "pending"
+  },
+  {
+    "keyword": "Ally Bank CD early withdrawal penalty calculation 2026",
+    "cluster": "savings-cds",
+    "status": "pending"
+  },
+  {
+    "keyword": "2026 federal income tax brackets and standard deduction IRS",
+    "cluster": "tax-freelance",
+    "status": "pending"
+  },
+  {
+    "keyword": "Chase mobile check deposit hold time over 5000 dollars",
+    "cluster": "bank-fees",
+    "status": "pending"
+  },
+  {
+    "keyword": "Amex Platinum balance transfer and cash advance fee rules 2026",
+    "cluster": "credit-cards",
+    "status": "pending"
+  },
+  {
+    "keyword": "FDIC insurance coverage limits for joint and trust accounts 2026",
+    "cluster": "savings-cds",
+    "status": "pending"
+  },
+  {
+    "keyword": "IRS 1099-NEC quarterly estimated tax deadlines and safe harbor rules 2026",
+    "cluster": "tax-freelance",
+    "status": "pending"
+  },
+  {
+    "keyword": "Zelle daily and monthly transfer limits at major US banks 2026",
+    "cluster": "bank-fees",
+    "status": "pending"
+  }
+]
