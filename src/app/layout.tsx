@@ -1,11 +1,25 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
 import './globals.css';
 
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ['latin'],
+  variable: '--font-jakarta',
+  weight: ['600', '700', '800'],
+});
+
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-inter',
+  weight: ['400', '500', '600'],
+});
+
 export const metadata: Metadata = {
-  title: 'TrendIntel — Personal Finance, Credit Cards & Banking Rules',
+  metadataBase: new URL('https://trendintel.blog'),
+  title: 'Trend Intel | Verified US Bank Fees & Financial Rules (2026)',
   description:
-    'Actionable breakdowns of bank fees, wire limits, credit score thresholds, tax brackets, and personal finance rules.',
+    'Independent, fact-checked US bank fee schedules, wire transfer limits, credit card rules, and IRS tax thresholds updated from official disclosures.',
 };
 
 export default function RootLayout({
@@ -14,23 +28,46 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${jakarta.variable} ${inter.variable}`}>
       <body>
         <header className="site-header">
           <div className="container site-header-inner">
             <Link href="/" className="brand">
-              Trend<span>Intel</span>
+              Trend <span>Intel</span>
             </Link>
-            <span className="tagline">
-              Personal Finance, Credit Cards &amp; Banking Rules
-            </span>
+
+            <nav className="nav-links" aria-label="Primary Navigation">
+              <Link href="/#bank-fees">Bank Fees</Link>
+              <Link href="/#credit-cards">Credit Cards</Link>
+              <Link href="/#savings-cds">Savings &amp; CDs</Link>
+              <Link href="/#freelance-tax">Freelance Tax</Link>
+              <Link href="/editorial-policy">Editorial Policy</Link>
+              <Link href="/about">About</Link>
+            </nav>
+
+            <div className="header-actions">
+              <Link href="/#guides" className="btn-cobalt">
+                Compare Fees
+              </Link>
+            </div>
           </div>
         </header>
+
         <main className="container">{children}</main>
+
         <footer className="site-footer">
-          <div className="container">
-            © {new Date().getFullYear()} TrendIntel (trendintel.blog). Practical
-            guides on banking rules, credit cards, and tax thresholds.
+          <div className="container footer-inner">
+            <div>
+              <strong>Trend Intel</strong> (trendintel.blog) — Independent US
+              Banking &amp; Personal Finance Research.
+            </div>
+            <div className="footer-links">
+              <Link href="/about">About</Link>
+              <Link href="/editorial-policy">Editorial Policy</Link>
+              <Link href="/financial-disclaimer">Financial Disclaimer</Link>
+              <Link href="/privacy-policy">Privacy Policy</Link>
+              <Link href="/contact">Contact</Link>
+            </div>
           </div>
         </footer>
       </body>

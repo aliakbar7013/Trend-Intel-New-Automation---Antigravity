@@ -1,52 +1,27 @@
 [
-  {
-    "keyword": "Bank of America international wire transfer fee and limits 2026",
-    "cluster": "bank-fees",
-    "status": "pending"
-  },
-  {
-    "keyword": "Wells Fargo domestic and international wire transfer fees and daily limits 2026",
-    "cluster": "bank-fees",
-    "status": "pending"
-  },
-  {
-    "keyword": "Capital One Venture X foreign transaction and authorized user fees 2026",
-    "cluster": "credit-cards",
-    "status": "pending"
-  },
-  {
-    "keyword": "Ally Bank CD early withdrawal penalty calculation 2026",
-    "cluster": "savings-cds",
-    "status": "pending"
-  },
-  {
-    "keyword": "2026 federal income tax brackets and standard deduction IRS",
-    "cluster": "tax-freelance",
-    "status": "pending"
-  },
-  {
-    "keyword": "Chase mobile check deposit hold time over 5000 dollars",
-    "cluster": "bank-fees",
-    "status": "pending"
-  },
-  {
-    "keyword": "Amex Platinum balance transfer and cash advance fee rules 2026",
-    "cluster": "credit-cards",
-    "status": "pending"
-  },
-  {
-    "keyword": "FDIC insurance coverage limits for joint and trust accounts 2026",
-    "cluster": "savings-cds",
-    "status": "pending"
-  },
-  {
-    "keyword": "IRS 1099-NEC quarterly estimated tax deadlines and safe harbor rules 2026",
-    "cluster": "tax-freelance",
-    "status": "pending"
-  },
-  {
-    "keyword": "Zelle daily and monthly transfer limits at major US banks 2026",
-    "cluster": "bank-fees",
-    "status": "pending"
-  }
+  { "id": 1, "keyword": "Bank of America mobile check deposit hold times and dollar limits 2026", "bank_or_tag": "Bank of America", "cluster": "bank-fees", "status": "pending" },
+  { "id": 2, "keyword": "Bank of America international wire transfer fee and daily limits 2026", "bank_or_tag": "Bank of America", "cluster": "bank-fees", "status": "pending" },
+  { "id": 3, "keyword": "Capital One Venture X foreign transaction and authorized user fee rules 2026", "bank_or_tag": "Capital One", "cluster": "credit-cards", "status": "pending" },
+  { "id": 4, "keyword": "Wells Fargo overdraft fee grace period and Extra Day Grace Period rules 2026", "bank_or_tag": "Wells Fargo", "cluster": "bank-fees", "status": "pending" },
+  { "id": 5, "keyword": "Ally Bank high-yield CD early withdrawal penalty calculation 2026", "bank_or_tag": "Ally Bank", "cluster": "savings-cds", "status": "pending" },
+  { "id": 6, "keyword": "IRS 1099-K reporting threshold and quarterly estimated tax safe harbor rules 2026", "bank_or_tag": "IRS Tax Limits", "cluster": "freelance-tax", "status": "pending" },
+  { "id": 7, "keyword": "Chase mobile check deposit hold time over 5000 dollars 2026", "bank_or_tag": "Chase", "cluster": "bank-fees", "status": "pending" },
+  { "id": 8, "keyword": "Chase Sapphire Preferred foreign transaction and cash advance fee rules 2026", "bank_or_tag": "Chase", "cluster": "credit-cards", "status": "pending" },
+  { "id": 9, "keyword": "Citi Double Cash balance transfer fee and 0 APR grace period rules 2026", "bank_or_tag": "Citi", "cluster": "credit-cards", "status": "pending" },
+  { "id": 10, "keyword": "Citi Priority vs Citigold wire transfer fee waivers and balance rules 2026", "bank_or_tag": "Citi", "cluster": "bank-fees", "status": "pending" },
+  { "id": 11, "keyword": "Wells Fargo domestic and international wire transfer fees and limits 2026", "bank_or_tag": "Wells Fargo", "cluster": "bank-fees", "status": "pending" },
+  { "id": 12, "keyword": "Ally Bank savings account excessive transaction fee and transfer limits 2026", "bank_or_tag": "Ally Bank", "cluster": "savings-cds", "status": "pending" },
+  { "id": 13, "keyword": "Capital One 360 Performance Savings wire and ACH transfer limits 2026", "bank_or_tag": "Capital One", "cluster": "savings-cds", "status": "pending" },
+  { "id": 14, "keyword": "2026 federal income tax brackets and standard deduction IRS", "bank_or_tag": "IRS Tax Limits", "cluster": "freelance-tax", "status": "pending" },
+  { "id": 15, "keyword": "IRS mileage rate and home office deduction rules for freelancers 2026", "bank_or_tag": "IRS Tax Limits", "cluster": "freelance-tax", "status": "pending" },
+  { "id": 16, "keyword": "Bank of America Advantage Banking monthly maintenance fee waiver rules 2026", "bank_or_tag": "Bank of America", "cluster": "bank-fees", "status": "pending" },
+  { "id": 17, "keyword": "Chase Total Checking monthly service fee waiver requirements 2026", "bank_or_tag": "Chase", "cluster": "bank-fees", "status": "pending" },
+  { "id": 18, "keyword": "Capital One Savor foreign transaction fee and authorized user rules 2026", "bank_or_tag": "Capital One", "cluster": "credit-cards", "status": "pending" },
+  { "id": 19, "keyword": "Wells Fargo Active Cash balance transfer fee and late fee rules 2026", "bank_or_tag": "Wells Fargo", "cluster": "credit-cards", "status": "pending" },
+  { "id": 20, "keyword": "Citi Custom Cash credit score threshold and 5 percent category cap 2026", "bank_or_tag": "Citi", "cluster": "credit-cards", "status": "pending" },
+  { "id": 21, "keyword": "FDIC insurance coverage limits for joint and revocable trust accounts 2026", "bank_or_tag": "Ally Bank", "cluster": "savings-cds", "status": "pending" },
+  { "id": 22, "keyword": "Chase CD early withdrawal penalty formula by term length 2026", "bank_or_tag": "Chase", "cluster": "savings-cds", "status": "pending" },
+  { "id": 23, "keyword": "IRS Solo 401k and SEP IRA contribution limits for self employed 2026", "bank_or_tag": "IRS Tax Limits", "cluster": "freelance-tax", "status": "pending" },
+  { "id": 24, "keyword": "Zelle daily and monthly transfer limits at Chase Bank of America and Wells Fargo 2026", "bank_or_tag": "Chase", "cluster": "bank-fees", "status": "pending" },
+  { "id": 25, "keyword": "IRS 1099-NEC quarterly estimated tax deadlines and penalty calculation 2026", "bank_or_tag": "IRS Tax Limits", "cluster": "freelance-tax", "status": "pending" }
 ]
