@@ -4,6 +4,7 @@ import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
 import AnalyticsBeacon from '@/components/AnalyticsBeacon';
 import PageTransition from '@/components/PageTransition';
 import ScrollReveal from '@/components/ScrollReveal';
+import PublicChrome from '@/components/PublicChrome';
 import './globals.css';
 
 const jakarta = Plus_Jakarta_Sans({
@@ -35,7 +36,8 @@ export default function RootLayout({
       <body>
         <AnalyticsBeacon />
         <ScrollReveal />
-        <header className="site-header">
+        <PublicChrome>
+          <header className="site-header">
           <div className="container site-header-inner">
             <Link href="/" className="brand">
               <img
@@ -65,12 +67,14 @@ export default function RootLayout({
             </div>
           </div>
         </header>
+        </PublicChrome>
 
         <main className="container">
           <PageTransition>{children}</PageTransition>
         </main>
 
-        <footer className="site-footer">
+        <PublicChrome>
+          <footer className="site-footer">
           <div className="container footer-inner">
             <div>
               <strong>Trend Intel</strong> (trendintel.blog) — Independent US
@@ -85,6 +89,7 @@ export default function RootLayout({
             </div>
           </div>
         </footer>
+        </PublicChrome>
       </body>
     </html>
   );
