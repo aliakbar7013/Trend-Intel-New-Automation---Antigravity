@@ -33,6 +33,13 @@ export default function RootLayout({
         <header className="site-header">
           <div className="container site-header-inner">
             <Link href="/" className="brand">
+              <img
+                src="/logo.jpg"
+                alt="Trend Intel"
+                width={32}
+                height={32}
+                style={{ borderRadius: '6px', objectFit: 'cover' }}
+              />
               Trend <span>Intel</span>
             </Link>
 
