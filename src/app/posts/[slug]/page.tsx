@@ -104,6 +104,21 @@ export default async function PostPage({
             <p style={{ margin: 0 }}>{post.description}</p>
           </div>
 
+          {post.image && (
+            <img
+              src={post.image}
+              alt={post.title}
+              style={{
+                width: '100%',
+                maxHeight: '360px',
+                objectFit: 'cover',
+                borderRadius: '12px',
+                border: '1px solid var(--border)',
+                marginBottom: '1.5rem',
+              }}
+            />
+          )}
+
           <div className="ad-slot ad-in-article" aria-label="Advertisement">
             ADVERTISEMENT
           </div>

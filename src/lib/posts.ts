@@ -24,6 +24,7 @@ export interface PostMeta {
   category: string;
   cluster: string;
   bankOrTag: string;
+  image?: string;
   tags: string[];
   keywords: string[];
   sources: string[];
@@ -61,6 +62,7 @@ export function getAllPosts(): PostMeta[] {
       category: (data.category as string) || 'Banking Rules',
       cluster: (data.cluster as string) || 'bank-fees',
       bankOrTag: (data.bank_or_tag as string) || (data.tags?.[0] as string) || 'Chase',
+      image: (data.image as string) || undefined,
       tags: Array.isArray(data.tags) ? data.tags : [],
       keywords: Array.isArray(data.keywords) ? data.keywords : [],
       sources: Array.isArray(data.sources) ? data.sources : [],
@@ -104,6 +106,7 @@ export function getPostBySlug(slug: string): Post | null {
         category: (data.category as string) || 'Banking Rules',
         cluster: (data.cluster as string) || 'bank-fees',
         bankOrTag: (data.bank_or_tag as string) || (data.tags?.[0] as string) || 'Chase',
+        image: (data.image as string) || undefined,
         tags: Array.isArray(data.tags) ? data.tags : [],
         keywords: Array.isArray(data.keywords) ? data.keywords : [],
         sources: Array.isArray(data.sources) ? data.sources : [],

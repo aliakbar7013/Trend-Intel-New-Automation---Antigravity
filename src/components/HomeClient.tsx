@@ -96,6 +96,19 @@ export default function HomeClient({ posts }: { posts: PostMeta[] }) {
           filteredPosts.map((post) => (
             <article key={post.slug} className="frosted-card">
               <div>
+                {post.image && (
+                  <img
+                    src={post.image}
+                    alt={post.title}
+                    style={{
+                      width: '100%',
+                      height: '160px',
+                      objectFit: 'cover',
+                      borderRadius: '8px',
+                      marginBottom: '0.85rem',
+                    }}
+                  />
+                )}
                 <span className="verified-badge">✓ Verified 2026</span>
                 <h3>{post.title}</h3>
                 <p>{post.description}</p>
