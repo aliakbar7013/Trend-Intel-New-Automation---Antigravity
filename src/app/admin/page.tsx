@@ -348,8 +348,8 @@ export default function AdminDashboardPage() {
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
-            gap: '0.85rem',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(130px, 1fr))',
+            gap: '0.75rem',
             marginBottom: '1.5rem',
           }}
         >
@@ -418,7 +418,7 @@ export default function AdminDashboardPage() {
                   <tbody>
                     {data.recentLog.map((item) => (
                       <tr key={item.slug}>
-                        <td className="tabular-nums">{item.date}</td>
+                        <td className="tabular-nums" style={{ whiteSpace: 'nowrap' }}>{item.date}</td>
                         <td>
                           <Link href={`/posts/${item.slug}`} target="_blank" style={{ color: '#2563EB', fontWeight: 600 }}>
                             {item.title}
