@@ -21,6 +21,9 @@ export async function generateMetadata({
   if (!post) return { title: 'Not Found' };
 
   const canonical = `https://trendintel.blog/posts/${post.slug}`;
+  const ogImage = post.image
+    ? `https://trendintel.blog${post.image}`
+    : 'https://trendintel.blog/logo.jpg';
 
   return {
     title: `${post.title} | Trend Intel`,
@@ -32,6 +35,7 @@ export async function generateMetadata({
       description: post.description,
       url: canonical,
       type: 'article',
+      images: [{ url: ogImage, width: 1200, height: 630, alt: post.title }],
     },
   };
 }
@@ -62,6 +66,7 @@ export default async function PostPage({
     '@type': 'Article',
     headline: post.title,
     description: post.description,
+    image: post.image ? `https://trendintel.blog${post.image}` : 'https://trendintel.blog/logo.jpg',
     datePublished: post.date,
     dateModified: verifiedDate,
     mainEntityOfPage: canonical,

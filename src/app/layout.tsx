@@ -24,6 +24,12 @@ export const metadata: Metadata = {
   title: 'Trend Intel | Verified US Bank Fees & Financial Rules (2026)',
   description:
     'Independent, fact-checked US bank fee schedules, wire transfer limits, credit card rules, and IRS tax thresholds updated from official disclosures.',
+  robots: {
+    index: true,
+    follow: true,
+    'max-image-preview': 'large',
+    'max-snippet': -1,
+  },
 };
 
 export default function RootLayout({
