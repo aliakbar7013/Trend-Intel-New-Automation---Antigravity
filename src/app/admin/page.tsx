@@ -194,6 +194,7 @@ export default function AdminDashboardPage() {
 
   return (
     <div
+      className="admin-shell"
       style={{
         display: 'grid',
         gridTemplateColumns: '250px minmax(0, 1fr)',
@@ -205,6 +206,7 @@ export default function AdminDashboardPage() {
     >
       {/* Left Sidebar */}
       <aside
+        className="admin-sidebar"
         style={{
           background: '#F8FAFC',
           border: '1px solid #E2E8F0',
