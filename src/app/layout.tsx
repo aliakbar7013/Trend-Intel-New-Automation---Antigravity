@@ -46,7 +46,7 @@ export default function RootLayout({
             </nav>
 
             <div className="header-actions">
-              <Link href="/#guides" className="btn-cobalt">
+              <Link href="/compare" className="btn-cobalt">
                 Compare Fees
               </Link>
             </div>
