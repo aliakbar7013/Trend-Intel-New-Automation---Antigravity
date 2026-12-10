@@ -15,6 +15,12 @@ export interface TocItem {
   text: string;
 }
 
+export interface KeyMetrics {
+  feeOrRate?: string;
+  waiverCondition?: string;
+  keyLimit?: string;
+}
+
 export interface PostMeta {
   slug: string;
   title: string;
@@ -25,6 +31,7 @@ export interface PostMeta {
   cluster: string;
   bankOrTag: string;
   image?: string;
+  keyMetrics?: KeyMetrics;
   tags: string[];
   keywords: string[];
   sources: string[];
@@ -63,6 +70,7 @@ export function getAllPosts(): PostMeta[] {
       cluster: (data.cluster as string) || 'bank-fees',
       bankOrTag: (data.bank_or_tag as string) || (data.tags?.[0] as string) || 'Chase',
       image: (data.image as string) || undefined,
+      keyMetrics: (data.keyMetrics as KeyMetrics) || undefined,
       tags: Array.isArray(data.tags) ? data.tags : [],
       keywords: Array.isArray(data.keywords) ? data.keywords : [],
       sources: Array.isArray(data.sources) ? data.sources : [],
@@ -107,6 +115,7 @@ export function getPostBySlug(slug: string): Post | null {
         cluster: (data.cluster as string) || 'bank-fees',
         bankOrTag: (data.bank_or_tag as string) || (data.tags?.[0] as string) || 'Chase',
         image: (data.image as string) || undefined,
+        keyMetrics: (data.keyMetrics as KeyMetrics) || undefined,
         tags: Array.isArray(data.tags) ? data.tags : [],
         keywords: Array.isArray(data.keywords) ? data.keywords : [],
         sources: Array.isArray(data.sources) ? data.sources : [],

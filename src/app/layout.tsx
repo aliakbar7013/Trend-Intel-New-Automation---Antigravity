@@ -44,10 +44,11 @@ export default function RootLayout({
             </Link>
 
             <nav className="nav-links" aria-label="Primary Navigation">
-              <Link href="/#bank-fees">Bank Fees</Link>
-              <Link href="/#credit-cards">Credit Cards</Link>
-              <Link href="/#savings-cds">Savings &amp; CDs</Link>
-              <Link href="/#freelance-tax">Freelance Tax</Link>
+              <Link href="/bank-fees">Bank Fees</Link>
+              <Link href="/credit-cards">Credit Cards</Link>
+              <Link href="/savings-cds">Savings &amp; CDs</Link>
+              <Link href="/freelance-tax">Freelance Tax</Link>
+              <Link href="/tools">Calculators</Link>
               <Link href="/editorial-policy">Editorial Policy</Link>
               <Link href="/about">About</Link>
             </nav>
