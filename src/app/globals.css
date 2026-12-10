@@ -452,12 +452,32 @@ a {
   color: #ffffff;
 }
 
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 1rem;
+  }
+  .article-layout {
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 1.5rem;
+  }
+}
+
 @media (max-width: 900px) {
   .article-layout {
     grid-template-columns: 1fr;
   }
+  .article-sidebar {
+    position: static;
+  }
   .nav-links {
-    display: none;
+    display: flex;
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    padding-top: 0.4rem;
+    gap: 1rem;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
   }
   .admin-shell {
     grid-template-columns: 1fr !important;
