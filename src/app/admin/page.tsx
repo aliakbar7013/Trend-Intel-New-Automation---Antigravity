@@ -140,7 +140,7 @@ export default function AdminDashboardPage() {
         <span className="verified-badge" style={{ marginBottom: '0.75rem' }}>MASTER ADMIN</span>
         <h1>Trend Intel Console</h1>
         <p style={{ color: '#64748B' }}>
-          Sign in with your admin email and <code>ADMIN_PASSWORD</code>.
+          Sign in with your admin email and password.
         </p>
         <form onSubmit={handleLogin} style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem', marginTop: '1rem' }}>
           <input

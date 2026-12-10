@@ -99,25 +99,26 @@ export default function CompareFeesPage() {
 
   const rows = useMemo(() => {
     const mapped = BANK_DATA.map((b) => {
-      let fee = 0;
+      let fee: number | null = 0;
       if (transferType === 'domestic_outgoing') {
         fee = channel === 'online' ? b.onlineDomestic : b.branchDomestic;
       } else if (transferType === 'international_usd') {
-        fee = channel === 'online' ? b.onlineIntlUsd : b.branchIntlUsd;
+        fee = b.bank === 'Ally Bank' ? null : channel === 'online' ? b.onlineIntlUsd : b.branchIntlUsd;
       } else if (transferType === 'incoming_wire') {
         fee = b.incomingWire;
       } else {
         fee = b.monthlyFee;
       }
 
-      const pct = amount > 0 ? ((fee / amount) * 100).toFixed(2) : '0.00';
+      const pct = amount > 0 && fee !== null ? ((fee / amount) * 100).toFixed(2) : '—';
       return { ...b, fee, pct };
     });
 
-    const minFee = Math.min(...mapped.map((m) => m.fee));
+    const validFees = mapped.map((m) => m.fee).filter((f): f is number => f !== null);
+    const minFee = validFees.length > 0 ? Math.min(...validFees) : 0;
     return mapped
-      .sort((a, b) => a.fee - b.fee)
-      .map((m) => ({ ...m, isBest: m.fee === minFee }));
+      .sort((a, b) => (a.fee ?? 9999) - (b.fee ?? 9999))
+      .map((m) => ({ ...m, isBest: m.fee !== null && m.fee === minFee }));
   }, [transferType, channel, amount]);
 
   return (
@@ -225,9 +226,9 @@ export default function CompareFeesPage() {
                   )}
                 </td>
                 <td className="tabular-nums">
-                  <strong>${row.fee}</strong>
+                  <strong>{row.fee === null ? 'N/A' : `$${row.fee}`}</strong>
                 </td>
-                <td className="tabular-nums">{row.pct}%</td>
+                <td className="tabular-nums">{row.pct === '—' ? '—' : `${row.pct}%`}</td>
                 <td className="tabular-nums">{row.dailyLimit}</td>
                 <td>{row.waiverRule}</td>
               </tr>

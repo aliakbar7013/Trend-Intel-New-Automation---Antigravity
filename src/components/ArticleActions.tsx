@@ -17,7 +17,7 @@ export default function ArticleActions({ summary }: { summary: string }) {
 
   return (
     <div className="no-print" style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.75rem' }}>
-      <a href="#frequently-asked-questions" className="filter-pill">
+      <a href="#frequently-asked-questions-faq" className="filter-pill">
         Jump to FAQ ↓
       </a>
       <button type="button" onClick={handleCopy} className="filter-pill">
