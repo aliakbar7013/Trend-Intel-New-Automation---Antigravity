@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { getAllPosts, getPostBySlug, getRelatedPosts } from '@/lib/posts';
 import ClusterCalculator from '@/components/calculators/ClusterCalculator';
 import ArticleActions from '@/components/ArticleActions';
+import EligibilityChecker from '@/components/EligibilityChecker';
 import NewsletterBox from '@/components/NewsletterBox';
 
 export function generateStaticParams() {
@@ -146,6 +147,8 @@ export default async function PostPage({
             <strong>Quick Answer</strong>
             <p style={{ margin: 0 }}>{post.description}</p>
           </div>
+
+          <EligibilityChecker cluster={post.cluster} config={post.eligibilityChecker} />
 
           {post.image && (
             <img

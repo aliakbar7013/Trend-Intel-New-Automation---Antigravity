@@ -16,12 +16,15 @@ export default function ArticleActions({ summary }: { summary: string }) {
   };
 
   return (
-    <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.75rem' }}>
+    <div className="no-print" style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginTop: '0.75rem' }}>
       <a href="#frequently-asked-questions" className="filter-pill">
         Jump to FAQ ↓
       </a>
       <button type="button" onClick={handleCopy} className="filter-pill">
         {copied ? '✓ Copied Summary' : 'Copy Summary'}
+      </button>
+      <button type="button" onClick={() => window.print()} className="filter-pill">
+        Print / Save PDF
       </button>
     </div>
   );

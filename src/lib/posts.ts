@@ -15,6 +15,20 @@ export interface TocItem {
   text: string;
 }
 
+export interface EligibilityRule {
+  match?: string[];
+  default?: boolean;
+  status: string;
+  tone: 'emerald' | 'cobalt' | 'amber';
+  summary: string;
+}
+
+export interface EligibilityCheckerConfig {
+  title: string;
+  steps: { label: string; options: string[] }[];
+  rules: EligibilityRule[];
+}
+
 export interface KeyMetrics {
   feeOrRate?: string;
   waiverCondition?: string;
@@ -32,6 +46,7 @@ export interface PostMeta {
   bankOrTag: string;
   image?: string;
   keyMetrics?: KeyMetrics;
+  eligibilityChecker?: EligibilityCheckerConfig;
   tags: string[];
   keywords: string[];
   sources: string[];
@@ -71,6 +86,7 @@ export function getAllPosts(): PostMeta[] {
       bankOrTag: (data.bank_or_tag as string) || (data.tags?.[0] as string) || 'Chase',
       image: (data.image as string) || undefined,
       keyMetrics: (data.keyMetrics as KeyMetrics) || undefined,
+      eligibilityChecker: (data.eligibilityChecker as EligibilityCheckerConfig) || undefined,
       tags: Array.isArray(data.tags) ? data.tags : [],
       keywords: Array.isArray(data.keywords) ? data.keywords : [],
       sources: Array.isArray(data.sources) ? data.sources : [],
@@ -116,6 +132,7 @@ export function getPostBySlug(slug: string): Post | null {
         bankOrTag: (data.bank_or_tag as string) || (data.tags?.[0] as string) || 'Chase',
         image: (data.image as string) || undefined,
         keyMetrics: (data.keyMetrics as KeyMetrics) || undefined,
+        eligibilityChecker: (data.eligibilityChecker as EligibilityCheckerConfig) || undefined,
         tags: Array.isArray(data.tags) ? data.tags : [],
         keywords: Array.isArray(data.keywords) ? data.keywords : [],
         sources: Array.isArray(data.sources) ? data.sources : [],

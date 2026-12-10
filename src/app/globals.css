@@ -498,3 +498,28 @@ a {
     transition: none;
   }
 }
+
+@media print {
+  .site-header,
+  .site-footer,
+  .article-sidebar,
+  .ad-slot,
+  .no-print {
+    display: none !important;
+  }
+  .article-layout {
+    display: block !important;
+    margin: 0 !important;
+  }
+  .article-main {
+    max-width: 100% !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12pt !important;
+  }
+  .prose table {
+    page-break-inside: avoid;
+  }
+}
