@@ -229,7 +229,7 @@ export default function AdminDashboardPage() {
               </span>
             </div>
             <div style={{ fontSize: '0.78rem', color: '#64748B', marginTop: '0.2rem' }}>
-              Auto-Blog &amp; SEO Engine
+              Editorial &amp; SEO Engine
             </div>
           </div>
 
@@ -401,7 +401,7 @@ export default function AdminDashboardPage() {
             {/* Left/Main Panel */}
             <div style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: '12px', padding: '1.25rem', boxShadow: '0 1px 3px rgba(15, 23, 42, 0.05)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem' }}>
-                <h2 style={{ fontSize: '1.05rem', margin: 0 }}>Recent Automated Publications</h2>
+                <h2 style={{ fontSize: '1.05rem', margin: 0 }}>Recent Publications</h2>
                 <button type="button" onClick={() => setActiveTab('queue')} style={{ background: 'none', border: 'none', color: '#2563EB', fontSize: '0.82rem', fontWeight: 600, cursor: 'pointer' }}>
                   View Full Queue &amp; Add Topic →
                 </button>
