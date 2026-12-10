@@ -43,6 +43,7 @@ interface DashboardData {
 
 export default function AdminDashboardPage() {
   const [authed, setAuthed] = useState<boolean | null>(null);
+  const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [loginError, setLoginError] = useState('');
   const [data, setData] = useState<DashboardData | null>(null);
@@ -76,10 +77,10 @@ export default function AdminDashboardPage() {
     const res = await fetch('/api/admin/login', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ password }),
+      body: JSON.stringify({ email, password }),
     });
     if (!res.ok) {
-      setLoginError('Invalid admin password.');
+      setLoginError('Invalid email or password.');
       return;
     }
     setPassword('');
@@ -118,6 +119,15 @@ export default function AdminDashboardPage() {
         <h1>Trend Intel Admin</h1>
         <p style={{ color: 'var(--muted)' }}>Enter your <code>ADMIN_PASSWORD</code> to view real-time analytics and automation logs.</p>
         <form onSubmit={handleLogin} style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem', marginTop: '1rem' }}>
+          <input
+            type="email"
+            required
+            placeholder="Admin email"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            className="search-input"
+            style={{ width: '100%' }}
+          />
           <input
             type="password"
             required

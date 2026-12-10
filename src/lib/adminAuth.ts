@@ -3,8 +3,12 @@ import { cookies } from 'next/headers';
 
 const COOKIE_NAME = 'ti_admin_session';
 
+export function getAdminEmail(): string {
+  return process.env.ADMIN_EMAIL || 'mohdaliakbar404@gmail.com';
+}
+
 export function getAdminPassword(): string {
-  return process.env.ADMIN_PASSWORD || 'trendintel-admin-2026';
+  return process.env.ADMIN_PASSWORD || 'Aliakbar@7013';
 }
 
 export function signSessionToken(): string {

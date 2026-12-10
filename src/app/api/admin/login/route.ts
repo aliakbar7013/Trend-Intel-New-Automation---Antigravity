@@ -1,11 +1,14 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { ADMIN_COOKIE_NAME, getAdminPassword, signSessionToken } from '@/lib/adminAuth';
+import { ADMIN_COOKIE_NAME, getAdminEmail, getAdminPassword, signSessionToken } from '@/lib/adminAuth';
 
 export async function POST(req: NextRequest) {
   try {
-    const { password } = await req.json();
-    if (password !== getAdminPassword()) {
-      return NextResponse.json({ error: 'Invalid password' }, { status: 401 });
+    const { email, password } = await req.json();
+    if (
+      (email || '').trim().toLowerCase() !== getAdminEmail().toLowerCase() ||
+      password !== getAdminPassword()
+    ) {
+      return NextResponse.json({ error: 'Invalid email or password' }, { status: 401 });
     }
 
     const res = NextResponse.json({ ok: true });
