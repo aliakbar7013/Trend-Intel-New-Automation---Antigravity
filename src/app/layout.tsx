@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
+import AnalyticsBeacon from '@/components/AnalyticsBeacon';
 import './globals.css';
 
 const jakarta = Plus_Jakarta_Sans({
@@ -30,6 +31,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${jakarta.variable} ${inter.variable}`}>
       <body>
+        <AnalyticsBeacon />
         <header className="site-header">
           <div className="container site-header-inner">
             <Link href="/" className="brand">
