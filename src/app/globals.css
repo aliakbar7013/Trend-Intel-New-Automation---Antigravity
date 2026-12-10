@@ -476,6 +476,22 @@ a {
   animation: pageEnter 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+@keyframes pulseDot {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.82);
+  }
+}
+
+.pulse-dot {
+  display: inline-block;
+  animation: pulseDot 1.8s ease-in-out infinite;
+}
+
 .reveal-on-scroll {
   opacity: 0;
   transform: translateY(14px);

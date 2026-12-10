@@ -315,7 +315,7 @@ export default function AdminDashboardPage() {
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
-            <span className="verified-badge">● Automation &amp; API: Operational</span>
+            <span className="verified-badge"><span className="pulse-dot">●</span> Automation &amp; API: Operational</span>
             <button type="button" onClick={handleTestPing} className="btn-cobalt" style={{ fontSize: '0.8rem', padding: '0.4rem 0.8rem' }}>
               Test Publish / Ping
             </button>
@@ -354,7 +354,7 @@ export default function AdminDashboardPage() {
           <div style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: '12px', padding: '1rem', boxShadow: '0 1px 3px rgba(15, 23, 42, 0.05)' }}>
             <div style={{ fontSize: '0.75rem', color: '#64748B', fontWeight: 600 }}>Active Viewers Now</div>
             <div className="tabular-nums" style={{ fontSize: '1.5rem', fontWeight: 800, color: '#0F172A', margin: '0.25rem 0' }}>{data.pulse.activeVisitors}</div>
-            <span className="verified-badge">● Live</span>
+            <span className="verified-badge"><span className="pulse-dot">●</span> Live</span>
           </div>
 
           <div style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: '12px', padding: '1rem', boxShadow: '0 1px 3px rgba(15, 23, 42, 0.05)' }}>
@@ -393,6 +393,7 @@ export default function AdminDashboardPage() {
         </div>
 
         {/* Tab-Specific Content */}
+        <div key={activeTab} className="page-transition">
         {(activeTab === 'overview' || activeTab === 'history') && (
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.25rem', marginBottom: '1.5rem' }}>
             {/* Left/Main Panel */}
@@ -568,6 +569,7 @@ export default function AdminDashboardPage() {
             )}
           </div>
         )}
+        </div>
       </div>
     </div>
   );
